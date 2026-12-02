@@ -1,4 +1,10 @@
-﻿node_modules/
+﻿# node_modules/
+# .env
+# .env.*
+# !.env.example
+node_modules
 .env
-.env.*
-!.env.example
+*.log
+dist
+.kgit
+coverage
